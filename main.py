@@ -1,6 +1,6 @@
 import os
 
-LINE = "BUG: Login rejects the password I invented at 2:14, forgot by 2:15, then typed into the username box in 9 screenshots I sent support."
+LINE = "BUG: I tested 'Delete all 2,314 photos permanently' on my only copies, confirmed three warnings unread, and the app obeyed perfectly."
 
 
 def main():

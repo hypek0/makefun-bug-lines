@@ -4,7 +4,7 @@
 
 # Self-Incriminating Bug Lines
 
-The bug report blames the login for rejecting a password invented at 2:14 and forgotten by 2:15 — a one-minute memory failure dressed up as a software defect.
+The subject line frames a photo wipe as an app fault: its author ran a permanent-delete check on 2,314 images that existed nowhere else, tapped through a trio of alerts without reading them, and got exactly the outcome requested.
 
 The self-incrimination lands last: that forgotten password was sitting in the username box all along — in nine screenshots, already sent to support.
 
